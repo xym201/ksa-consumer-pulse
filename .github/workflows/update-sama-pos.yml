@@ -1,0 +1,46 @@
+name: Update SAMA POS data
+
+on:
+  schedule:
+    # SAMA usually publishes on Sunday/Monday. Check Sun–Tue at 09:00 Riyadh (06:00 UTC).
+    - cron: "0 6 * * 0,1,2"
+  workflow_dispatch:
+    inputs:
+      weeks:
+        description: "How many recent Saturdays to look for (use ~56 to backfill a year)"
+        default: "6"
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Download new reports
+        run: python scripts/download_sama_pos.py --weeks "${{ github.event.inputs.weeks || '6' }}"
+
+      - name: Parse all reports (fails if any table does not add up)
+        run: python scripts/parse_sama_pos.py data/raw/sama_pos/*.pdf -o data/pos_weekly.csv
+
+      - name: Commit updated data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          if git diff --cached --quiet; then
+            echo "No new data."
+          else
+            git commit -m "Update SAMA POS data ($(date -u +%Y-%m-%d))"
+            git push
+          fi

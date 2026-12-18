@@ -1,0 +1,737 @@
+week_start,week_end,dimension,parent,name,transactions_k,value_sar_k,source_file
+2025-11-23,2025-11-29,activity,,"Apparel, Clothing & Accessories",11798.0,1522030.0,pos_2025-12-20.pdf
+2025-11-23,2025-11-29,activity,,Bakeries & Pastries,7697.0,300598.0,pos_2025-12-20.pdf
+2025-11-23,2025-11-29,activity,,Construction & Building Materials,2526.0,417501.0,pos_2025-12-20.pdf
+2025-11-23,2025-11-29,activity,,Education,145.0,62260.0,pos_2025-12-20.pdf
+2025-11-23,2025-11-29,activity,,Electronic & Electric Devices,1866.0,198065.0,pos_2025-12-20.pdf
+2025-11-23,2025-11-29,activity,,Food & Beverages,53464.0,2310335.0,pos_2025-12-20.pdf
+2025-11-23,2025-11-29,activity,,Furniture & Home Supplies,2807.0,537039.0,pos_2025-12-20.pdf
+2025-11-23,2025-11-29,activity,,Gas Stations,17939.0,1049959.0,pos_2025-12-20.pdf
+2025-11-23,2025-11-29,activity,,Health,10093.0,862837.0,pos_2025-12-20.pdf
+2025-11-23,2025-11-29,activity,,Hotels,1045.0,445166.0,pos_2025-12-20.pdf
+2025-11-23,2025-11-29,activity,,Jewelry,300.0,354453.0,pos_2025-12-20.pdf
+2025-11-23,2025-11-29,activity,,Laundry Services,3153.0,65100.0,pos_2025-12-20.pdf
+2025-11-23,2025-11-29,activity,,Others,41265.0,2530309.0,pos_2025-12-20.pdf
+2025-11-23,2025-11-29,activity,,Professional & Business Services,12516.0,840508.0,pos_2025-12-20.pdf
+2025-11-23,2025-11-29,activity,,Public Utilities & Services,766.0,52051.0,pos_2025-12-20.pdf
+2025-11-23,2025-11-29,activity,,Recreation & Culture,4022.0,384344.0,pos_2025-12-20.pdf
+2025-11-23,2025-11-29,activity,,Restaurants & Cafés,58125.0,1903262.0,pos_2025-12-20.pdf
+2025-11-23,2025-11-29,activity,,Telecommunication,4434.0,210962.0,pos_2025-12-20.pdf
+2025-11-23,2025-11-29,activity,,Total,240249.0,15098393.0,pos_2025-12-20.pdf
+2025-11-23,2025-11-29,activity,,Transportation,6289.0,1051614.0,pos_2025-12-20.pdf
+2025-11-23,2025-11-29,activity,Health,Medical Services,3256.0,467396.0,pos_2025-12-20.pdf
+2025-11-23,2025-11-29,activity,Health,Personal Care,2985.0,150860.0,pos_2025-12-20.pdf
+2025-11-23,2025-11-29,activity,Health,Pharmacies & Medical Supplies,3852.0,244580.0,pos_2025-12-20.pdf
+2025-11-23,2025-11-29,activity,Recreation & Culture,Books & Stationery,769.0,128385.0,pos_2025-12-20.pdf
+2025-11-23,2025-11-29,activity,Recreation & Culture,Recreation,3253.0,255959.0,pos_2025-12-20.pdf
+2025-11-23,2025-11-29,activity,Transportation,Airlines,155.0,44612.0,pos_2025-12-20.pdf
+2025-11-23,2025-11-29,activity,Transportation,Auto & Equipment Rentals,325.0,87134.0,pos_2025-12-20.pdf
+2025-11-23,2025-11-29,activity,Transportation,Freight Transport & Postal & Courier Services,268.0,45711.0,pos_2025-12-20.pdf
+2025-11-23,2025-11-29,activity,Transportation,Maintenance & Repair of Vehicles,2635.0,249365.0,pos_2025-12-20.pdf
+2025-11-23,2025-11-29,activity,Transportation,Others,939.0,74293.0,pos_2025-12-20.pdf
+2025-11-23,2025-11-29,activity,Transportation,Trade of Vehicles & Spare Parts,1967.0,550500.0,pos_2025-12-20.pdf
+2025-11-23,2025-11-29,city,,Abha,2862.0,158674.0,pos_2025-12-20.pdf
+2025-11-23,2025-11-29,city,,Abu-Areesh,1075.0,50365.0,pos_2025-12-20.pdf
+2025-11-23,2025-11-29,city,,Afeef,502.0,25191.0,pos_2025-12-20.pdf
+2025-11-23,2025-11-29,city,,Ahad-Almasarha,393.0,16003.0,pos_2025-12-20.pdf
+2025-11-23,2025-11-29,city,,Ahad-Rufaidah,433.0,21865.0,pos_2025-12-20.pdf
+2025-11-23,2025-11-29,city,,Al-Badaea,368.0,15928.0,pos_2025-12-20.pdf
+2025-11-23,2025-11-29,city,,Al-Baha,899.0,51764.0,pos_2025-12-20.pdf
+2025-11-23,2025-11-29,city,,Al-Bekairiyah,509.0,24470.0,pos_2025-12-20.pdf
+2025-11-23,2025-11-29,city,,Al-Dahran,818.0,53863.0,pos_2025-12-20.pdf
+2025-11-23,2025-11-29,city,,Al-Darb,440.0,20490.0,pos_2025-12-20.pdf
+2025-11-23,2025-11-29,city,,Al-Dawadmi,971.0,53479.0,pos_2025-12-20.pdf
+2025-11-23,2025-11-29,city,,Al-Gunfudah,1199.0,55515.0,pos_2025-12-20.pdf
+2025-11-23,2025-11-29,city,,Al-Hofuf,2284.0,143841.0,pos_2025-12-20.pdf
+2025-11-23,2025-11-29,city,,Al-Jubail,2558.0,152392.0,pos_2025-12-20.pdf
+2025-11-23,2025-11-29,city,,Al-Khafji,689.0,41105.0,pos_2025-12-20.pdf
+2025-11-23,2025-11-29,city,,Al-Kharj,2386.0,129279.0,pos_2025-12-20.pdf
+2025-11-23,2025-11-29,city,,Al-Khubar,5235.0,442662.0,pos_2025-12-20.pdf
+2025-11-23,2025-11-29,city,,Al-Madinah,10085.0,654128.0,pos_2025-12-20.pdf
+2025-11-23,2025-11-29,city,,Al-Majma'a,731.0,39576.0,pos_2025-12-20.pdf
+2025-11-23,2025-11-29,city,,Al-Mubarraz,783.0,53159.0,pos_2025-12-20.pdf
+2025-11-23,2025-11-29,city,,Al-Muzahmiya,516.0,26975.0,pos_2025-12-20.pdf
+2025-11-23,2025-11-29,city,,Al-Neairiyah,391.0,21289.0,pos_2025-12-20.pdf
+2025-11-23,2025-11-29,city,,Al-Ola,450.0,28828.0,pos_2025-12-20.pdf
+2025-11-23,2025-11-29,city,,Al-Qateef,1542.0,90597.0,pos_2025-12-20.pdf
+2025-11-23,2025-11-29,city,,Al-Queyah,423.0,20981.0,pos_2025-12-20.pdf
+2025-11-23,2025-11-29,city,,Al-Qurayyat,935.0,46385.0,pos_2025-12-20.pdf
+2025-11-23,2025-11-29,city,,Al-Rass,1157.0,66617.0,pos_2025-12-20.pdf
+2025-11-23,2025-11-29,city,,Al-Tayef,6119.0,333143.0,pos_2025-12-20.pdf
+2025-11-23,2025-11-29,city,,Al-Zulfi,529.0,28379.0,pos_2025-12-20.pdf
+2025-11-23,2025-11-29,city,,Al-laith,420.0,16170.0,pos_2025-12-20.pdf
+2025-11-23,2025-11-29,city,,Amluj,405.0,20780.0,pos_2025-12-20.pdf
+2025-11-23,2025-11-29,city,,Ar'ar,1265.0,72195.0,pos_2025-12-20.pdf
+2025-11-23,2025-11-29,city,,Baish,470.0,19286.0,pos_2025-12-20.pdf
+2025-11-23,2025-11-29,city,,Besha,1053.0,55103.0,pos_2025-12-20.pdf
+2025-11-23,2025-11-29,city,,Buraidah,5612.0,387277.0,pos_2025-12-20.pdf
+2025-11-23,2025-11-29,city,,Dammam,9680.0,708077.0,pos_2025-12-20.pdf
+2025-11-23,2025-11-29,city,,Hafrel-Batin,2778.0,159090.0,pos_2025-12-20.pdf
+2025-11-23,2025-11-29,city,,Hayel,4313.0,260021.0,pos_2025-12-20.pdf
+2025-11-23,2025-11-29,city,,Jazan,3341.0,189747.0,pos_2025-12-20.pdf
+2025-11-23,2025-11-29,city,,Jeddah,28487.0,2029929.0,pos_2025-12-20.pdf
+2025-11-23,2025-11-29,city,,Khamis-Mushait,3880.0,271364.0,pos_2025-12-20.pdf
+2025-11-23,2025-11-29,city,,Mahayel,1567.0,74653.0,pos_2025-12-20.pdf
+2025-11-23,2025-11-29,city,,Makkah,9680.0,625056.0,pos_2025-12-20.pdf
+2025-11-23,2025-11-29,city,,Najran,2680.0,169925.0,pos_2025-12-20.pdf
+2025-11-23,2025-11-29,city,,Onaizah,1638.0,99193.0,pos_2025-12-20.pdf
+2025-11-23,2025-11-29,city,,Others,26085.0,1212585.0,pos_2025-12-20.pdf
+2025-11-23,2025-11-29,city,,Rabehg,608.0,25274.0,pos_2025-12-20.pdf
+2025-11-23,2025-11-29,city,,Rafha,576.0,28363.0,pos_2025-12-20.pdf
+2025-11-23,2025-11-29,city,,Riyadh,75196.0,5084784.0,pos_2025-12-20.pdf
+2025-11-23,2025-11-29,city,,Sabya,1086.0,53223.0,pos_2025-12-20.pdf
+2025-11-23,2025-11-29,city,,Safwa,280.0,12042.0,pos_2025-12-20.pdf
+2025-11-23,2025-11-29,city,,Saihat,413.0,22555.0,pos_2025-12-20.pdf
+2025-11-23,2025-11-29,city,,Sakaka,1522.0,96589.0,pos_2025-12-20.pdf
+2025-11-23,2025-11-29,city,,Samta,780.0,31770.0,pos_2025-12-20.pdf
+2025-11-23,2025-11-29,city,,Shagraa,329.0,18077.0,pos_2025-12-20.pdf
+2025-11-23,2025-11-29,city,,Sharora,590.0,25790.0,pos_2025-12-20.pdf
+2025-11-23,2025-11-29,city,,Tabarjal,485.0,24683.0,pos_2025-12-20.pdf
+2025-11-23,2025-11-29,city,,Tabouk,4668.0,277218.0,pos_2025-12-20.pdf
+2025-11-23,2025-11-29,city,,Tareef,345.0,14793.0,pos_2025-12-20.pdf
+2025-11-23,2025-11-29,city,,Wadil-Dawaser,560.0,30142.0,pos_2025-12-20.pdf
+2025-11-23,2025-11-29,city,,Yanbu,2179.0,115695.0,pos_2025-12-20.pdf
+2025-11-30,2025-12-06,activity,,"Apparel, Clothing & Accessories",10526.0,1274223.0,pos_2025-12-20.pdf
+2025-11-30,2025-12-06,activity,,Bakeries & Pastries,7513.0,280902.0,pos_2025-12-20.pdf
+2025-11-30,2025-12-06,activity,,Construction & Building Materials,2601.0,430657.0,pos_2025-12-20.pdf
+2025-11-30,2025-12-06,activity,,Education,233.0,218726.0,pos_2025-12-20.pdf
+2025-11-30,2025-12-06,activity,,Electronic & Electric Devices,1885.0,203522.0,pos_2025-12-20.pdf
+2025-11-30,2025-12-06,activity,,Food & Beverages,53951.0,2349010.0,pos_2025-12-20.pdf
+2025-11-30,2025-12-06,activity,,Furniture & Home Supplies,2779.0,518645.0,pos_2025-12-20.pdf
+2025-11-30,2025-12-06,activity,,Gas Stations,17148.0,991396.0,pos_2025-12-20.pdf
+2025-11-30,2025-12-06,activity,,Health,10034.0,871872.0,pos_2025-12-20.pdf
+2025-11-30,2025-12-06,activity,,Hotels,773.0,335976.0,pos_2025-12-20.pdf
+2025-11-30,2025-12-06,activity,,Jewelry,289.0,325903.0,pos_2025-12-20.pdf
+2025-11-30,2025-12-06,activity,,Laundry Services,2998.0,61113.0,pos_2025-12-20.pdf
+2025-11-30,2025-12-06,activity,,Others,40550.0,2452481.0,pos_2025-12-20.pdf
+2025-11-30,2025-12-06,activity,,Professional & Business Services,12410.0,832143.0,pos_2025-12-20.pdf
+2025-11-30,2025-12-06,activity,,Public Utilities & Services,814.0,54747.0,pos_2025-12-20.pdf
+2025-11-30,2025-12-06,activity,,Recreation & Culture,4211.0,359769.0,pos_2025-12-20.pdf
+2025-11-30,2025-12-06,activity,,Restaurants & Cafés,56677.0,1662675.0,pos_2025-12-20.pdf
+2025-11-30,2025-12-06,activity,,Telecommunication,4480.0,206821.0,pos_2025-12-20.pdf
+2025-11-30,2025-12-06,activity,,Total,236182.0,14447659.0,pos_2025-12-20.pdf
+2025-11-30,2025-12-06,activity,,Transportation,6308.0,1017079.0,pos_2025-12-20.pdf
+2025-11-30,2025-12-06,activity,Health,Medical Services,3504.0,505348.0,pos_2025-12-20.pdf
+2025-11-30,2025-12-06,activity,Health,Personal Care,2755.0,130058.0,pos_2025-12-20.pdf
+2025-11-30,2025-12-06,activity,Health,Pharmacies & Medical Supplies,3775.0,236467.0,pos_2025-12-20.pdf
+2025-11-30,2025-12-06,activity,Recreation & Culture,Books & Stationery,1420.0,132628.0,pos_2025-12-20.pdf
+2025-11-30,2025-12-06,activity,Recreation & Culture,Recreation,2791.0,227141.0,pos_2025-12-20.pdf
+2025-11-30,2025-12-06,activity,Transportation,Airlines,142.0,46284.0,pos_2025-12-20.pdf
+2025-11-30,2025-12-06,activity,Transportation,Auto & Equipment Rentals,293.0,76180.0,pos_2025-12-20.pdf
+2025-11-30,2025-12-06,activity,Transportation,Freight Transport & Postal & Courier Services,321.0,60930.0,pos_2025-12-20.pdf
+2025-11-30,2025-12-06,activity,Transportation,Maintenance & Repair of Vehicles,2583.0,241717.0,pos_2025-12-20.pdf
+2025-11-30,2025-12-06,activity,Transportation,Others,963.0,80741.0,pos_2025-12-20.pdf
+2025-11-30,2025-12-06,activity,Transportation,Trade of Vehicles & Spare Parts,2005.0,511227.0,pos_2025-12-20.pdf
+2025-11-30,2025-12-06,city,,Abha,3045.0,163493.0,pos_2025-12-20.pdf
+2025-11-30,2025-12-06,city,,Abu-Areesh,1070.0,48855.0,pos_2025-12-20.pdf
+2025-11-30,2025-12-06,city,,Afeef,471.0,23587.0,pos_2025-12-20.pdf
+2025-11-30,2025-12-06,city,,Ahad-Almasarha,387.0,16083.0,pos_2025-12-20.pdf
+2025-11-30,2025-12-06,city,,Ahad-Rufaidah,494.0,24420.0,pos_2025-12-20.pdf
+2025-11-30,2025-12-06,city,,Al-Badaea,348.0,14828.0,pos_2025-12-20.pdf
+2025-11-30,2025-12-06,city,,Al-Baha,993.0,55345.0,pos_2025-12-20.pdf
+2025-11-30,2025-12-06,city,,Al-Bekairiyah,468.0,22107.0,pos_2025-12-20.pdf
+2025-11-30,2025-12-06,city,,Al-Dahran,812.0,54149.0,pos_2025-12-20.pdf
+2025-11-30,2025-12-06,city,,Al-Darb,354.0,16727.0,pos_2025-12-20.pdf
+2025-11-30,2025-12-06,city,,Al-Dawadmi,977.0,52155.0,pos_2025-12-20.pdf
+2025-11-30,2025-12-06,city,,Al-Gunfudah,1095.0,50232.0,pos_2025-12-20.pdf
+2025-11-30,2025-12-06,city,,Al-Hofuf,2323.0,143804.0,pos_2025-12-20.pdf
+2025-11-30,2025-12-06,city,,Al-Jubail,2691.0,158885.0,pos_2025-12-20.pdf
+2025-11-30,2025-12-06,city,,Al-Khafji,686.0,40770.0,pos_2025-12-20.pdf
+2025-11-30,2025-12-06,city,,Al-Kharj,2466.0,129253.0,pos_2025-12-20.pdf
+2025-11-30,2025-12-06,city,,Al-Khubar,4954.0,406387.0,pos_2025-12-20.pdf
+2025-11-30,2025-12-06,city,,Al-Madinah,9329.0,577359.0,pos_2025-12-20.pdf
+2025-11-30,2025-12-06,city,,Al-Majma'a,742.0,38175.0,pos_2025-12-20.pdf
+2025-11-30,2025-12-06,city,,Al-Mubarraz,791.0,55714.0,pos_2025-12-20.pdf
+2025-11-30,2025-12-06,city,,Al-Muzahmiya,497.0,25033.0,pos_2025-12-20.pdf
+2025-11-30,2025-12-06,city,,Al-Neairiyah,379.0,20094.0,pos_2025-12-20.pdf
+2025-11-30,2025-12-06,city,,Al-Ola,406.0,22883.0,pos_2025-12-20.pdf
+2025-11-30,2025-12-06,city,,Al-Qateef,1575.0,93445.0,pos_2025-12-20.pdf
+2025-11-30,2025-12-06,city,,Al-Queyah,399.0,19674.0,pos_2025-12-20.pdf
+2025-11-30,2025-12-06,city,,Al-Qurayyat,1014.0,49493.0,pos_2025-12-20.pdf
+2025-11-30,2025-12-06,city,,Al-Rass,1100.0,63762.0,pos_2025-12-20.pdf
+2025-11-30,2025-12-06,city,,Al-Tayef,6014.0,315523.0,pos_2025-12-20.pdf
+2025-11-30,2025-12-06,city,,Al-Zulfi,484.0,24971.0,pos_2025-12-20.pdf
+2025-11-30,2025-12-06,city,,Al-laith,398.0,15110.0,pos_2025-12-20.pdf
+2025-11-30,2025-12-06,city,,Amluj,392.0,18690.0,pos_2025-12-20.pdf
+2025-11-30,2025-12-06,city,,Ar'ar,1308.0,70051.0,pos_2025-12-20.pdf
+2025-11-30,2025-12-06,city,,Baish,480.0,21193.0,pos_2025-12-20.pdf
+2025-11-30,2025-12-06,city,,Besha,1131.0,57059.0,pos_2025-12-20.pdf
+2025-11-30,2025-12-06,city,,Buraidah,5394.0,361387.0,pos_2025-12-20.pdf
+2025-11-30,2025-12-06,city,,Dammam,9727.0,713713.0,pos_2025-12-20.pdf
+2025-11-30,2025-12-06,city,,Hafrel-Batin,2815.0,154543.0,pos_2025-12-20.pdf
+2025-11-30,2025-12-06,city,,Hayel,4197.0,243251.0,pos_2025-12-20.pdf
+2025-11-30,2025-12-06,city,,Jazan,3240.0,176906.0,pos_2025-12-20.pdf
+2025-11-30,2025-12-06,city,,Jeddah,27297.0,1909861.0,pos_2025-12-20.pdf
+2025-11-30,2025-12-06,city,,Khamis-Mushait,4258.0,294478.0,pos_2025-12-20.pdf
+2025-11-30,2025-12-06,city,,Mahayel,1462.0,69784.0,pos_2025-12-20.pdf
+2025-11-30,2025-12-06,city,,Makkah,9291.0,586524.0,pos_2025-12-20.pdf
+2025-11-30,2025-12-06,city,,Najran,2861.0,172722.0,pos_2025-12-20.pdf
+2025-11-30,2025-12-06,city,,Onaizah,1526.0,89828.0,pos_2025-12-20.pdf
+2025-11-30,2025-12-06,city,,Others,24999.0,1096574.0,pos_2025-12-20.pdf
+2025-11-30,2025-12-06,city,,Rabehg,611.0,25799.0,pos_2025-12-20.pdf
+2025-11-30,2025-12-06,city,,Rafha,561.0,27176.0,pos_2025-12-20.pdf
+2025-11-30,2025-12-06,city,,Riyadh,74160.0,4887972.0,pos_2025-12-20.pdf
+2025-11-30,2025-12-06,city,,Sabya,1088.0,54067.0,pos_2025-12-20.pdf
+2025-11-30,2025-12-06,city,,Safwa,287.0,12492.0,pos_2025-12-20.pdf
+2025-11-30,2025-12-06,city,,Saihat,433.0,25561.0,pos_2025-12-20.pdf
+2025-11-30,2025-12-06,city,,Sakaka,1530.0,92867.0,pos_2025-12-20.pdf
+2025-11-30,2025-12-06,city,,Samta,771.0,30664.0,pos_2025-12-20.pdf
+2025-11-30,2025-12-06,city,,Shagraa,330.0,17598.0,pos_2025-12-20.pdf
+2025-11-30,2025-12-06,city,,Sharora,620.0,26746.0,pos_2025-12-20.pdf
+2025-11-30,2025-12-06,city,,Tabarjal,553.0,27006.0,pos_2025-12-20.pdf
+2025-11-30,2025-12-06,city,,Tabouk,4893.0,280733.0,pos_2025-12-20.pdf
+2025-11-30,2025-12-06,city,,Tareef,359.0,15704.0,pos_2025-12-20.pdf
+2025-11-30,2025-12-06,city,,Wadil-Dawaser,580.0,30215.0,pos_2025-12-20.pdf
+2025-11-30,2025-12-06,city,,Yanbu,2267.0,114180.0,pos_2025-12-20.pdf
+2025-12-07,2025-12-13,activity,,"Apparel, Clothing & Accessories",9926.0,1163920.0,pos_2025-12-20.pdf
+2025-12-07,2025-12-13,activity,,Bakeries & Pastries,7479.0,264718.0,pos_2025-12-20.pdf
+2025-12-07,2025-12-13,activity,,Construction & Building Materials,2567.0,407323.0,pos_2025-12-20.pdf
+2025-12-07,2025-12-13,activity,,Education,187.0,124911.0,pos_2025-12-20.pdf
+2025-12-07,2025-12-13,activity,,Electronic & Electric Devices,1830.0,184309.0,pos_2025-12-20.pdf
+2025-12-07,2025-12-13,activity,,Food & Beverages,53895.0,2012985.0,pos_2025-12-20.pdf
+2025-12-07,2025-12-13,activity,,Furniture & Home Supplies,2710.0,465024.0,pos_2025-12-20.pdf
+2025-12-07,2025-12-13,activity,,Gas Stations,17691.0,998282.0,pos_2025-12-20.pdf
+2025-12-07,2025-12-13,activity,,Health,9693.0,809856.0,pos_2025-12-20.pdf
+2025-12-07,2025-12-13,activity,,Hotels,863.0,373541.0,pos_2025-12-20.pdf
+2025-12-07,2025-12-13,activity,,Jewelry,278.0,329708.0,pos_2025-12-20.pdf
+2025-12-07,2025-12-13,activity,,Laundry Services,2825.0,51582.0,pos_2025-12-20.pdf
+2025-12-07,2025-12-13,activity,,Others,40048.0,2156664.0,pos_2025-12-20.pdf
+2025-12-07,2025-12-13,activity,,Professional & Business Services,12529.0,772590.0,pos_2025-12-20.pdf
+2025-12-07,2025-12-13,activity,,Public Utilities & Services,855.0,51650.0,pos_2025-12-20.pdf
+2025-12-07,2025-12-13,activity,,Recreation & Culture,4036.0,326345.0,pos_2025-12-20.pdf
+2025-12-07,2025-12-13,activity,,Restaurants & Cafés,58489.0,1723668.0,pos_2025-12-20.pdf
+2025-12-07,2025-12-13,activity,,Telecommunication,4258.0,174666.0,pos_2025-12-20.pdf
+2025-12-07,2025-12-13,activity,,Total,236121.0,13311312.0,pos_2025-12-20.pdf
+2025-12-07,2025-12-13,activity,,Transportation,5962.0,919571.0,pos_2025-12-20.pdf
+2025-12-07,2025-12-13,activity,Health,Medical Services,3318.0,471446.0,pos_2025-12-20.pdf
+2025-12-07,2025-12-13,activity,Health,Personal Care,2719.0,126002.0,pos_2025-12-20.pdf
+2025-12-07,2025-12-13,activity,Health,Pharmacies & Medical Supplies,3655.0,212407.0,pos_2025-12-20.pdf
+2025-12-07,2025-12-13,activity,Recreation & Culture,Books & Stationery,1218.0,114420.0,pos_2025-12-20.pdf
+2025-12-07,2025-12-13,activity,Recreation & Culture,Recreation,2817.0,211924.0,pos_2025-12-20.pdf
+2025-12-07,2025-12-13,activity,Transportation,Airlines,149.0,44388.0,pos_2025-12-20.pdf
+2025-12-07,2025-12-13,activity,Transportation,Auto & Equipment Rentals,297.0,70703.0,pos_2025-12-20.pdf
+2025-12-07,2025-12-13,activity,Transportation,Freight Transport & Postal & Courier Services,243.0,34572.0,pos_2025-12-20.pdf
+2025-12-07,2025-12-13,activity,Transportation,Maintenance & Repair of Vehicles,2419.0,219161.0,pos_2025-12-20.pdf
+2025-12-07,2025-12-13,activity,Transportation,Others,955.0,71056.0,pos_2025-12-20.pdf
+2025-12-07,2025-12-13,activity,Transportation,Trade of Vehicles & Spare Parts,1898.0,479691.0,pos_2025-12-20.pdf
+2025-12-07,2025-12-13,city,,Abha,3015.0,147657.0,pos_2025-12-20.pdf
+2025-12-07,2025-12-13,city,,Abu-Areesh,1047.0,40351.0,pos_2025-12-20.pdf
+2025-12-07,2025-12-13,city,,Afeef,458.0,19732.0,pos_2025-12-20.pdf
+2025-12-07,2025-12-13,city,,Ahad-Almasarha,378.0,12764.0,pos_2025-12-20.pdf
+2025-12-07,2025-12-13,city,,Ahad-Rufaidah,466.0,18208.0,pos_2025-12-20.pdf
+2025-12-07,2025-12-13,city,,Al-Badaea,350.0,13482.0,pos_2025-12-20.pdf
+2025-12-07,2025-12-13,city,,Al-Baha,955.0,45507.0,pos_2025-12-20.pdf
+2025-12-07,2025-12-13,city,,Al-Bekairiyah,464.0,20150.0,pos_2025-12-20.pdf
+2025-12-07,2025-12-13,city,,Al-Dahran,826.0,50935.0,pos_2025-12-20.pdf
+2025-12-07,2025-12-13,city,,Al-Darb,380.0,16063.0,pos_2025-12-20.pdf
+2025-12-07,2025-12-13,city,,Al-Dawadmi,956.0,45038.0,pos_2025-12-20.pdf
+2025-12-07,2025-12-13,city,,Al-Gunfudah,1111.0,45414.0,pos_2025-12-20.pdf
+2025-12-07,2025-12-13,city,,Al-Hofuf,2343.0,132939.0,pos_2025-12-20.pdf
+2025-12-07,2025-12-13,city,,Al-Jubail,2676.0,144756.0,pos_2025-12-20.pdf
+2025-12-07,2025-12-13,city,,Al-Khafji,690.0,36181.0,pos_2025-12-20.pdf
+2025-12-07,2025-12-13,city,,Al-Kharj,2435.0,112768.0,pos_2025-12-20.pdf
+2025-12-07,2025-12-13,city,,Al-Khubar,5055.0,388496.0,pos_2025-12-20.pdf
+2025-12-07,2025-12-13,city,,Al-Madinah,9485.0,551118.0,pos_2025-12-20.pdf
+2025-12-07,2025-12-13,city,,Al-Majma'a,742.0,34443.0,pos_2025-12-20.pdf
+2025-12-07,2025-12-13,city,,Al-Mubarraz,789.0,48278.0,pos_2025-12-20.pdf
+2025-12-07,2025-12-13,city,,Al-Muzahmiya,496.0,22935.0,pos_2025-12-20.pdf
+2025-12-07,2025-12-13,city,,Al-Neairiyah,387.0,18675.0,pos_2025-12-20.pdf
+2025-12-07,2025-12-13,city,,Al-Ola,414.0,22407.0,pos_2025-12-20.pdf
+2025-12-07,2025-12-13,city,,Al-Qateef,1608.0,91426.0,pos_2025-12-20.pdf
+2025-12-07,2025-12-13,city,,Al-Queyah,382.0,16559.0,pos_2025-12-20.pdf
+2025-12-07,2025-12-13,city,,Al-Qurayyat,975.0,40232.0,pos_2025-12-20.pdf
+2025-12-07,2025-12-13,city,,Al-Rass,1072.0,54167.0,pos_2025-12-20.pdf
+2025-12-07,2025-12-13,city,,Al-Tayef,5877.0,271251.0,pos_2025-12-20.pdf
+2025-12-07,2025-12-13,city,,Al-Zulfi,507.0,24070.0,pos_2025-12-20.pdf
+2025-12-07,2025-12-13,city,,Al-laith,387.0,12465.0,pos_2025-12-20.pdf
+2025-12-07,2025-12-13,city,,Amluj,392.0,16592.0,pos_2025-12-20.pdf
+2025-12-07,2025-12-13,city,,Ar'ar,1266.0,57703.0,pos_2025-12-20.pdf
+2025-12-07,2025-12-13,city,,Baish,468.0,16773.0,pos_2025-12-20.pdf
+2025-12-07,2025-12-13,city,,Besha,1066.0,47329.0,pos_2025-12-20.pdf
+2025-12-07,2025-12-13,city,,Buraidah,5354.0,331175.0,pos_2025-12-20.pdf
+2025-12-07,2025-12-13,city,,Dammam,9668.0,651554.0,pos_2025-12-20.pdf
+2025-12-07,2025-12-13,city,,Hafrel-Batin,2769.0,132692.0,pos_2025-12-20.pdf
+2025-12-07,2025-12-13,city,,Hayel,4038.0,210696.0,pos_2025-12-20.pdf
+2025-12-07,2025-12-13,city,,Jazan,3281.0,160644.0,pos_2025-12-20.pdf
+2025-12-07,2025-12-13,city,,Jeddah,27395.0,1774933.0,pos_2025-12-20.pdf
+2025-12-07,2025-12-13,city,,Khamis-Mushait,4068.0,250912.0,pos_2025-12-20.pdf
+2025-12-07,2025-12-13,city,,Mahayel,1451.0,60616.0,pos_2025-12-20.pdf
+2025-12-07,2025-12-13,city,,Makkah,9531.0,568564.0,pos_2025-12-20.pdf
+2025-12-07,2025-12-13,city,,Najran,2884.0,150546.0,pos_2025-12-20.pdf
+2025-12-07,2025-12-13,city,,Onaizah,1538.0,84995.0,pos_2025-12-20.pdf
+2025-12-07,2025-12-13,city,,Others,25119.0,991930.0,pos_2025-12-20.pdf
+2025-12-07,2025-12-13,city,,Rabehg,619.0,22215.0,pos_2025-12-20.pdf
+2025-12-07,2025-12-13,city,,Rafha,544.0,22534.0,pos_2025-12-20.pdf
+2025-12-07,2025-12-13,city,,Riyadh,74567.0,4634312.0,pos_2025-12-20.pdf
+2025-12-07,2025-12-13,city,,Sabya,1052.0,46964.0,pos_2025-12-20.pdf
+2025-12-07,2025-12-13,city,,Safwa,289.0,11793.0,pos_2025-12-20.pdf
+2025-12-07,2025-12-13,city,,Saihat,455.0,24126.0,pos_2025-12-20.pdf
+2025-12-07,2025-12-13,city,,Sakaka,1482.0,75780.0,pos_2025-12-20.pdf
+2025-12-07,2025-12-13,city,,Samta,778.0,25382.0,pos_2025-12-20.pdf
+2025-12-07,2025-12-13,city,,Shagraa,332.0,15809.0,pos_2025-12-20.pdf
+2025-12-07,2025-12-13,city,,Sharora,663.0,22420.0,pos_2025-12-20.pdf
+2025-12-07,2025-12-13,city,,Tabarjal,527.0,24089.0,pos_2025-12-20.pdf
+2025-12-07,2025-12-13,city,,Tabouk,4701.0,239754.0,pos_2025-12-20.pdf
+2025-12-07,2025-12-13,city,,Tareef,352.0,13424.0,pos_2025-12-20.pdf
+2025-12-07,2025-12-13,city,,Wadil-Dawaser,566.0,27263.0,pos_2025-12-20.pdf
+2025-12-07,2025-12-13,city,,Yanbu,2181.0,99324.0,pos_2025-12-20.pdf
+2025-12-14,2025-12-20,activity,,"Apparel, Clothing & Accessories",9830.0,1218671.0,pos_2025-12-20.pdf
+2025-12-14,2025-12-20,activity,,Bakeries & Pastries,6817.0,233135.0,pos_2025-12-20.pdf
+2025-12-14,2025-12-20,activity,,Construction & Building Materials,2436.0,395718.0,pos_2025-12-20.pdf
+2025-12-14,2025-12-20,activity,,Education,141.0,92422.0,pos_2025-12-20.pdf
+2025-12-14,2025-12-20,activity,,Electronic & Electric Devices,1707.0,181993.0,pos_2025-12-20.pdf
+2025-12-14,2025-12-20,activity,,Food & Beverages,50034.0,1894401.0,pos_2025-12-20.pdf
+2025-12-14,2025-12-20,activity,,Furniture & Home Supplies,2602.0,474604.0,pos_2025-12-20.pdf
+2025-12-14,2025-12-20,activity,,Gas Stations,16440.0,919670.0,pos_2025-12-20.pdf
+2025-12-14,2025-12-20,activity,,Health,8632.0,726592.0,pos_2025-12-20.pdf
+2025-12-14,2025-12-20,activity,,Hotels,726.0,346344.0,pos_2025-12-20.pdf
+2025-12-14,2025-12-20,activity,,Jewelry,242.0,291854.0,pos_2025-12-20.pdf
+2025-12-14,2025-12-20,activity,,Laundry Services,2594.0,47812.0,pos_2025-12-20.pdf
+2025-12-14,2025-12-20,activity,,Others,36956.0,2001210.0,pos_2025-12-20.pdf
+2025-12-14,2025-12-20,activity,,Professional & Business Services,11554.0,725338.0,pos_2025-12-20.pdf
+2025-12-14,2025-12-20,activity,,Public Utilities & Services,752.0,47607.0,pos_2025-12-20.pdf
+2025-12-14,2025-12-20,activity,,Recreation & Culture,3543.0,287818.0,pos_2025-12-20.pdf
+2025-12-14,2025-12-20,activity,,Restaurants & Cafés,54029.0,1571718.0,pos_2025-12-20.pdf
+2025-12-14,2025-12-20,activity,,Telecommunication,3852.0,155715.0,pos_2025-12-20.pdf
+2025-12-14,2025-12-20,activity,,Total,218298.0,12488356.0,pos_2025-12-20.pdf
+2025-12-14,2025-12-20,activity,,Transportation,5412.0,875735.0,pos_2025-12-20.pdf
+2025-12-14,2025-12-20,activity,Health,Medical Services,3029.0,434511.0,pos_2025-12-20.pdf
+2025-12-14,2025-12-20,activity,Health,Personal Care,2307.0,102838.0,pos_2025-12-20.pdf
+2025-12-14,2025-12-20,activity,Health,Pharmacies & Medical Supplies,3296.0,189243.0,pos_2025-12-20.pdf
+2025-12-14,2025-12-20,activity,Recreation & Culture,Books & Stationery,1230.0,109417.0,pos_2025-12-20.pdf
+2025-12-14,2025-12-20,activity,Recreation & Culture,Recreation,2313.0,178400.0,pos_2025-12-20.pdf
+2025-12-14,2025-12-20,activity,Transportation,Airlines,131.0,42491.0,pos_2025-12-20.pdf
+2025-12-14,2025-12-20,activity,Transportation,Auto & Equipment Rentals,266.0,65484.0,pos_2025-12-20.pdf
+2025-12-14,2025-12-20,activity,Transportation,Freight Transport & Postal & Courier Services,228.0,33396.0,pos_2025-12-20.pdf
+2025-12-14,2025-12-20,activity,Transportation,Maintenance & Repair of Vehicles,2186.0,198688.0,pos_2025-12-20.pdf
+2025-12-14,2025-12-20,activity,Transportation,Others,857.0,64948.0,pos_2025-12-20.pdf
+2025-12-14,2025-12-20,activity,Transportation,Trade of Vehicles & Spare Parts,1744.0,470728.0,pos_2025-12-20.pdf
+2025-12-14,2025-12-20,city,,Abha,2778.0,134664.0,pos_2025-12-20.pdf
+2025-12-14,2025-12-20,city,,Abu-Areesh,938.0,34945.0,pos_2025-12-20.pdf
+2025-12-14,2025-12-20,city,,Afeef,405.0,17612.0,pos_2025-12-20.pdf
+2025-12-14,2025-12-20,city,,Ahad-Almasarha,333.0,10561.0,pos_2025-12-20.pdf
+2025-12-14,2025-12-20,city,,Ahad-Rufaidah,434.0,16295.0,pos_2025-12-20.pdf
+2025-12-14,2025-12-20,city,,Al-Badaea,328.0,12740.0,pos_2025-12-20.pdf
+2025-12-14,2025-12-20,city,,Al-Baha,875.0,42299.0,pos_2025-12-20.pdf
+2025-12-14,2025-12-20,city,,Al-Bekairiyah,423.0,18197.0,pos_2025-12-20.pdf
+2025-12-14,2025-12-20,city,,Al-Dahran,751.0,45683.0,pos_2025-12-20.pdf
+2025-12-14,2025-12-20,city,,Al-Darb,309.0,12966.0,pos_2025-12-20.pdf
+2025-12-14,2025-12-20,city,,Al-Dawadmi,874.0,41518.0,pos_2025-12-20.pdf
+2025-12-14,2025-12-20,city,,Al-Gunfudah,962.0,38621.0,pos_2025-12-20.pdf
+2025-12-14,2025-12-20,city,,Al-Hofuf,2110.0,122996.0,pos_2025-12-20.pdf
+2025-12-14,2025-12-20,city,,Al-Jubail,2486.0,136987.0,pos_2025-12-20.pdf
+2025-12-14,2025-12-20,city,,Al-Khafji,620.0,32537.0,pos_2025-12-20.pdf
+2025-12-14,2025-12-20,city,,Al-Kharj,2286.0,106010.0,pos_2025-12-20.pdf
+2025-12-14,2025-12-20,city,,Al-Khubar,4695.0,362757.0,pos_2025-12-20.pdf
+2025-12-14,2025-12-20,city,,Al-Madinah,8592.0,521163.0,pos_2025-12-20.pdf
+2025-12-14,2025-12-20,city,,Al-Majma'a,677.0,32517.0,pos_2025-12-20.pdf
+2025-12-14,2025-12-20,city,,Al-Mubarraz,707.0,43250.0,pos_2025-12-20.pdf
+2025-12-14,2025-12-20,city,,Al-Muzahmiya,476.0,22069.0,pos_2025-12-20.pdf
+2025-12-14,2025-12-20,city,,Al-Neairiyah,361.0,18042.0,pos_2025-12-20.pdf
+2025-12-14,2025-12-20,city,,Al-Ola,394.0,22344.0,pos_2025-12-20.pdf
+2025-12-14,2025-12-20,city,,Al-Qateef,1495.0,86643.0,pos_2025-12-20.pdf
+2025-12-14,2025-12-20,city,,Al-Queyah,352.0,15252.0,pos_2025-12-20.pdf
+2025-12-14,2025-12-20,city,,Al-Qurayyat,842.0,33529.0,pos_2025-12-20.pdf
+2025-12-14,2025-12-20,city,,Al-Rass,982.0,49916.0,pos_2025-12-20.pdf
+2025-12-14,2025-12-20,city,,Al-Tayef,5275.0,243016.0,pos_2025-12-20.pdf
+2025-12-14,2025-12-20,city,,Al-Zulfi,463.0,22709.0,pos_2025-12-20.pdf
+2025-12-14,2025-12-20,city,,Al-laith,337.0,10194.0,pos_2025-12-20.pdf
+2025-12-14,2025-12-20,city,,Amluj,345.0,15307.0,pos_2025-12-20.pdf
+2025-12-14,2025-12-20,city,,Ar'ar,1147.0,51167.0,pos_2025-12-20.pdf
+2025-12-14,2025-12-20,city,,Baish,415.0,14504.0,pos_2025-12-20.pdf
+2025-12-14,2025-12-20,city,,Besha,943.0,39998.0,pos_2025-12-20.pdf
+2025-12-14,2025-12-20,city,,Buraidah,4947.0,322719.0,pos_2025-12-20.pdf
+2025-12-14,2025-12-20,city,,Dammam,8911.0,608269.0,pos_2025-12-20.pdf
+2025-12-14,2025-12-20,city,,Hafrel-Batin,2423.0,117287.0,pos_2025-12-20.pdf
+2025-12-14,2025-12-20,city,,Hayel,3547.0,187352.0,pos_2025-12-20.pdf
+2025-12-14,2025-12-20,city,,Jazan,2878.0,139460.0,pos_2025-12-20.pdf
+2025-12-14,2025-12-20,city,,Jeddah,26145.0,1727155.0,pos_2025-12-20.pdf
+2025-12-14,2025-12-20,city,,Khamis-Mushait,3767.0,232797.0,pos_2025-12-20.pdf
+2025-12-14,2025-12-20,city,,Mahayel,1280.0,52120.0,pos_2025-12-20.pdf
+2025-12-14,2025-12-20,city,,Makkah,8765.0,538708.0,pos_2025-12-20.pdf
+2025-12-14,2025-12-20,city,,Najran,2662.0,135455.0,pos_2025-12-20.pdf
+2025-12-14,2025-12-20,city,,Onaizah,1402.0,76312.0,pos_2025-12-20.pdf
+2025-12-14,2025-12-20,city,,Others,23076.0,893086.0,pos_2025-12-20.pdf
+2025-12-14,2025-12-20,city,,Rabehg,576.0,20425.0,pos_2025-12-20.pdf
+2025-12-14,2025-12-20,city,,Rafha,480.0,19674.0,pos_2025-12-20.pdf
+2025-12-14,2025-12-20,city,,Riyadh,69842.0,4416568.0,pos_2025-12-20.pdf
+2025-12-14,2025-12-20,city,,Sabya,914.0,39588.0,pos_2025-12-20.pdf
+2025-12-14,2025-12-20,city,,Safwa,265.0,10696.0,pos_2025-12-20.pdf
+2025-12-14,2025-12-20,city,,Saihat,409.0,22193.0,pos_2025-12-20.pdf
+2025-12-14,2025-12-20,city,,Sakaka,1319.0,68642.0,pos_2025-12-20.pdf
+2025-12-14,2025-12-20,city,,Samta,676.0,24340.0,pos_2025-12-20.pdf
+2025-12-14,2025-12-20,city,,Shagraa,319.0,15807.0,pos_2025-12-20.pdf
+2025-12-14,2025-12-20,city,,Sharora,631.0,21680.0,pos_2025-12-20.pdf
+2025-12-14,2025-12-20,city,,Tabarjal,457.0,20682.0,pos_2025-12-20.pdf
+2025-12-14,2025-12-20,city,,Tabouk,4272.0,216153.0,pos_2025-12-20.pdf
+2025-12-14,2025-12-20,city,,Tareef,316.0,11646.0,pos_2025-12-20.pdf
+2025-12-14,2025-12-20,city,,Wadil-Dawaser,521.0,22679.0,pos_2025-12-20.pdf
+2025-12-14,2025-12-20,city,,Yanbu,2085.0,97853.0,pos_2025-12-20.pdf
+2026-11-08,2026-11-14,activity,,"Apparel, Clothing & Accessories",12375.0,1492877.0,pos_2026-12-05.pdf
+2026-11-08,2026-11-14,activity,,Bakeries & Pastries,6829.0,254915.0,pos_2026-12-05.pdf
+2026-11-08,2026-11-14,activity,,Construction & Building Materials,3744.0,451432.0,pos_2026-12-05.pdf
+2026-11-08,2026-11-14,activity,,Education,179.0,107558.0,pos_2026-12-05.pdf
+2026-11-08,2026-11-14,activity,,Electronic & Electric Devices,2063.0,189556.0,pos_2026-12-05.pdf
+2026-11-08,2026-11-14,activity,,Food & Beverages,60862.0,2313299.0,pos_2026-12-05.pdf
+2026-11-08,2026-11-14,activity,,Furniture & Home Supplies,3214.0,477693.0,pos_2026-12-05.pdf
+2026-11-08,2026-11-14,activity,,Gas Stations,18469.0,1039803.0,pos_2026-12-05.pdf
+2026-11-08,2026-11-14,activity,,Health,10110.0,844786.0,pos_2026-12-05.pdf
+2026-11-08,2026-11-14,activity,,Hotels,749.0,229841.0,pos_2026-12-05.pdf
+2026-11-08,2026-11-14,activity,,Jewelry,400.0,489122.0,pos_2026-12-05.pdf
+2026-11-08,2026-11-14,activity,,Laundry Services,3106.0,59905.0,pos_2026-12-05.pdf
+2026-11-08,2026-11-14,activity,,Others,40174.0,1957593.0,pos_2026-12-05.pdf
+2026-11-08,2026-11-14,activity,,Professional & Business Services,12890.0,575549.0,pos_2026-12-05.pdf
+2026-11-08,2026-11-14,activity,,Public Utilities & Services,1336.0,81212.0,pos_2026-12-05.pdf
+2026-11-08,2026-11-14,activity,,Recreation & Culture,4235.0,349285.0,pos_2026-12-05.pdf
+2026-11-08,2026-11-14,activity,,Restaurants & Cafés,63554.0,1840897.0,pos_2026-12-05.pdf
+2026-11-08,2026-11-14,activity,,Telecommunication,5468.0,254975.0,pos_2026-12-05.pdf
+2026-11-08,2026-11-14,activity,,Total,257375.0,14027207.0,pos_2026-12-05.pdf
+2026-11-08,2026-11-14,activity,,Transportation,7616.0,1016910.0,pos_2026-12-05.pdf
+2026-11-08,2026-11-14,activity,Health,Medical Services,3597.0,496763.0,pos_2026-12-05.pdf
+2026-11-08,2026-11-14,activity,Health,Personal Care,2876.0,131346.0,pos_2026-12-05.pdf
+2026-11-08,2026-11-14,activity,Health,Pharmacies & Medical Supplies,3637.0,216677.0,pos_2026-12-05.pdf
+2026-11-08,2026-11-14,activity,Recreation & Culture,Books & Stationery,1486.0,129953.0,pos_2026-12-05.pdf
+2026-11-08,2026-11-14,activity,Recreation & Culture,Recreation,2749.0,219332.0,pos_2026-12-05.pdf
+2026-11-08,2026-11-14,activity,Transportation,Airlines,180.0,33262.0,pos_2026-12-05.pdf
+2026-11-08,2026-11-14,activity,Transportation,Auto & Equipment Rentals,246.0,54379.0,pos_2026-12-05.pdf
+2026-11-08,2026-11-14,activity,Transportation,Freight Transport & Postal & Courier Services,343.0,40029.0,pos_2026-12-05.pdf
+2026-11-08,2026-11-14,activity,Transportation,Maintenance & Repair of Vehicles,3004.0,253066.0,pos_2026-12-05.pdf
+2026-11-08,2026-11-14,activity,Transportation,Others,1083.0,87941.0,pos_2026-12-05.pdf
+2026-11-08,2026-11-14,activity,Transportation,Trade of Vehicles & Spare Parts,2760.0,548233.0,pos_2026-12-05.pdf
+2026-11-08,2026-11-14,city,,Abha,3118.0,160424.0,pos_2026-12-05.pdf
+2026-11-08,2026-11-14,city,,Abu-Areesh,996.0,40046.0,pos_2026-12-05.pdf
+2026-11-08,2026-11-14,city,,Afeef,529.0,22574.0,pos_2026-12-05.pdf
+2026-11-08,2026-11-14,city,,Ahad-Almasarha,377.0,11843.0,pos_2026-12-05.pdf
+2026-11-08,2026-11-14,city,,Ahad-Rufaidah,514.0,22020.0,pos_2026-12-05.pdf
+2026-11-08,2026-11-14,city,,Al-Badaea,391.0,15443.0,pos_2026-12-05.pdf
+2026-11-08,2026-11-14,city,,Al-Baha,1066.0,49456.0,pos_2026-12-05.pdf
+2026-11-08,2026-11-14,city,,Al-Bekairiyah,498.0,24300.0,pos_2026-12-05.pdf
+2026-11-08,2026-11-14,city,,Al-Dahran,774.0,51284.0,pos_2026-12-05.pdf
+2026-11-08,2026-11-14,city,,Al-Darb,293.0,12493.0,pos_2026-12-05.pdf
+2026-11-08,2026-11-14,city,,Al-Dawadmi,1014.0,50160.0,pos_2026-12-05.pdf
+2026-11-08,2026-11-14,city,,Al-Gunfudah,1095.0,40509.0,pos_2026-12-05.pdf
+2026-11-08,2026-11-14,city,,Al-Hofuf,2445.0,141181.0,pos_2026-12-05.pdf
+2026-11-08,2026-11-14,city,,Al-Jubail,2863.0,150410.0,pos_2026-12-05.pdf
+2026-11-08,2026-11-14,city,,Al-Khafji,740.0,39686.0,pos_2026-12-05.pdf
+2026-11-08,2026-11-14,city,,Al-Kharj,2745.0,130209.0,pos_2026-12-05.pdf
+2026-11-08,2026-11-14,city,,Al-Khubar,5343.0,398246.0,pos_2026-12-05.pdf
+2026-11-08,2026-11-14,city,,Al-Madinah,9779.0,561607.0,pos_2026-12-05.pdf
+2026-11-08,2026-11-14,city,,Al-Majma'a,797.0,39780.0,pos_2026-12-05.pdf
+2026-11-08,2026-11-14,city,,Al-Mubarraz,882.0,52711.0,pos_2026-12-05.pdf
+2026-11-08,2026-11-14,city,,Al-Muzahmiya,587.0,27550.0,pos_2026-12-05.pdf
+2026-11-08,2026-11-14,city,,Al-Neairiyah,451.0,21958.0,pos_2026-12-05.pdf
+2026-11-08,2026-11-14,city,,Al-Ola,404.0,17621.0,pos_2026-12-05.pdf
+2026-11-08,2026-11-14,city,,Al-Qateef,1657.0,100051.0,pos_2026-12-05.pdf
+2026-11-08,2026-11-14,city,,Al-Queyah,438.0,18061.0,pos_2026-12-05.pdf
+2026-11-08,2026-11-14,city,,Al-Qurayyat,1019.0,43754.0,pos_2026-12-05.pdf
+2026-11-08,2026-11-14,city,,Al-Rass,1164.0,60944.0,pos_2026-12-05.pdf
+2026-11-08,2026-11-14,city,,Al-Tayef,6227.0,290343.0,pos_2026-12-05.pdf
+2026-11-08,2026-11-14,city,,Al-Zulfi,534.0,26677.0,pos_2026-12-05.pdf
+2026-11-08,2026-11-14,city,,Al-laith,389.0,11758.0,pos_2026-12-05.pdf
+2026-11-08,2026-11-14,city,,Amluj,393.0,15579.0,pos_2026-12-05.pdf
+2026-11-08,2026-11-14,city,,Ar'ar,1370.0,65009.0,pos_2026-12-05.pdf
+2026-11-08,2026-11-14,city,,Baish,462.0,16265.0,pos_2026-12-05.pdf
+2026-11-08,2026-11-14,city,,Besha,1160.0,50089.0,pos_2026-12-05.pdf
+2026-11-08,2026-11-14,city,,Buraidah,5885.0,385131.0,pos_2026-12-05.pdf
+2026-11-08,2026-11-14,city,,Dammam,10300.0,702280.0,pos_2026-12-05.pdf
+2026-11-08,2026-11-14,city,,Hafrel-Batin,3134.0,158980.0,pos_2026-12-05.pdf
+2026-11-08,2026-11-14,city,,Hayel,4380.0,237754.0,pos_2026-12-05.pdf
+2026-11-08,2026-11-14,city,,Jazan,3126.0,150564.0,pos_2026-12-05.pdf
+2026-11-08,2026-11-14,city,,Jeddah,28748.0,1830536.0,pos_2026-12-05.pdf
+2026-11-08,2026-11-14,city,,Khamis-Mushait,4300.0,264336.0,pos_2026-12-05.pdf
+2026-11-08,2026-11-14,city,,Mahayel,1534.0,64943.0,pos_2026-12-05.pdf
+2026-11-08,2026-11-14,city,,Makkah,9783.0,524265.0,pos_2026-12-05.pdf
+2026-11-08,2026-11-14,city,,Najran,3008.0,142989.0,pos_2026-12-05.pdf
+2026-11-08,2026-11-14,city,,Onaizah,1666.0,89380.0,pos_2026-12-05.pdf
+2026-11-08,2026-11-14,city,,Others,26952.0,993078.0,pos_2026-12-05.pdf
+2026-11-08,2026-11-14,city,,Rabehg,661.0,21834.0,pos_2026-12-05.pdf
+2026-11-08,2026-11-14,city,,Rafha,615.0,25656.0,pos_2026-12-05.pdf
+2026-11-08,2026-11-14,city,,Riyadh,86948.0,5010426.0,pos_2026-12-05.pdf
+2026-11-08,2026-11-14,city,,Sabya,1009.0,44127.0,pos_2026-12-05.pdf
+2026-11-08,2026-11-14,city,,Safwa,285.0,11244.0,pos_2026-12-05.pdf
+2026-11-08,2026-11-14,city,,Saihat,431.0,22723.0,pos_2026-12-05.pdf
+2026-11-08,2026-11-14,city,,Sakaka,1631.0,85574.0,pos_2026-12-05.pdf
+2026-11-08,2026-11-14,city,,Samta,774.0,29773.0,pos_2026-12-05.pdf
+2026-11-08,2026-11-14,city,,Shagraa,383.0,18791.0,pos_2026-12-05.pdf
+2026-11-08,2026-11-14,city,,Sharora,689.0,23552.0,pos_2026-12-05.pdf
+2026-11-08,2026-11-14,city,,Tabarjal,560.0,23585.0,pos_2026-12-05.pdf
+2026-11-08,2026-11-14,city,,Tabouk,4747.0,237775.0,pos_2026-12-05.pdf
+2026-11-08,2026-11-14,city,,Tareef,396.0,15299.0,pos_2026-12-05.pdf
+2026-11-08,2026-11-14,city,,Wadil-Dawaser,629.0,30224.0,pos_2026-12-05.pdf
+2026-11-08,2026-11-14,city,,Yanbu,2289.0,102348.0,pos_2026-12-05.pdf
+2026-11-15,2026-11-21,activity,,"Apparel, Clothing & Accessories",10987.0,1291960.0,pos_2026-12-05.pdf
+2026-11-15,2026-11-21,activity,,Bakeries & Pastries,6437.0,243738.0,pos_2026-12-05.pdf
+2026-11-15,2026-11-21,activity,,Construction & Building Materials,3481.0,450063.0,pos_2026-12-05.pdf
+2026-11-15,2026-11-21,activity,,Education,159.0,89864.0,pos_2026-12-05.pdf
+2026-11-15,2026-11-21,activity,,Electronic & Electric Devices,1914.0,179983.0,pos_2026-12-05.pdf
+2026-11-15,2026-11-21,activity,,Food & Beverages,57137.0,2111941.0,pos_2026-12-05.pdf
+2026-11-15,2026-11-21,activity,,Furniture & Home Supplies,2973.0,458665.0,pos_2026-12-05.pdf
+2026-11-15,2026-11-21,activity,,Gas Stations,17358.0,974190.0,pos_2026-12-05.pdf
+2026-11-15,2026-11-21,activity,,Health,9790.0,819392.0,pos_2026-12-05.pdf
+2026-11-15,2026-11-21,activity,,Hotels,815.0,295451.0,pos_2026-12-05.pdf
+2026-11-15,2026-11-21,activity,,Jewelry,458.0,785673.0,pos_2026-12-05.pdf
+2026-11-15,2026-11-21,activity,,Laundry Services,2873.0,56043.0,pos_2026-12-05.pdf
+2026-11-15,2026-11-21,activity,,Others,37582.0,1836909.0,pos_2026-12-05.pdf
+2026-11-15,2026-11-21,activity,,Professional & Business Services,12354.0,555172.0,pos_2026-12-05.pdf
+2026-11-15,2026-11-21,activity,,Public Utilities & Services,1233.0,74746.0,pos_2026-12-05.pdf
+2026-11-15,2026-11-21,activity,,Recreation & Culture,3838.0,345426.0,pos_2026-12-05.pdf
+2026-11-15,2026-11-21,activity,,Restaurants & Cafés,59171.0,1709945.0,pos_2026-12-05.pdf
+2026-11-15,2026-11-21,activity,,Telecommunication,5408.0,231734.0,pos_2026-12-05.pdf
+2026-11-15,2026-11-21,activity,,Total,241081.0,13502220.0,pos_2026-12-05.pdf
+2026-11-15,2026-11-21,activity,,Transportation,7111.0,991325.0,pos_2026-12-05.pdf
+2026-11-15,2026-11-21,activity,Health,Medical Services,3419.0,478353.0,pos_2026-12-05.pdf
+2026-11-15,2026-11-21,activity,Health,Personal Care,2904.0,139894.0,pos_2026-12-05.pdf
+2026-11-15,2026-11-21,activity,Health,Pharmacies & Medical Supplies,3467.0,201146.0,pos_2026-12-05.pdf
+2026-11-15,2026-11-21,activity,Recreation & Culture,Books & Stationery,1213.0,132826.0,pos_2026-12-05.pdf
+2026-11-15,2026-11-21,activity,Recreation & Culture,Recreation,2626.0,212601.0,pos_2026-12-05.pdf
+2026-11-15,2026-11-21,activity,Transportation,Airlines,177.0,34425.0,pos_2026-12-05.pdf
+2026-11-15,2026-11-21,activity,Transportation,Auto & Equipment Rentals,234.0,55646.0,pos_2026-12-05.pdf
+2026-11-15,2026-11-21,activity,Transportation,Freight Transport & Postal & Courier Services,319.0,38071.0,pos_2026-12-05.pdf
+2026-11-15,2026-11-21,activity,Transportation,Maintenance & Repair of Vehicles,2886.0,247525.0,pos_2026-12-05.pdf
+2026-11-15,2026-11-21,activity,Transportation,Others,1026.0,83719.0,pos_2026-12-05.pdf
+2026-11-15,2026-11-21,activity,Transportation,Trade of Vehicles & Spare Parts,2470.0,531938.0,pos_2026-12-05.pdf
+2026-11-15,2026-11-21,city,,Abha,2703.0,144495.0,pos_2026-12-05.pdf
+2026-11-15,2026-11-21,city,,Abu-Areesh,899.0,36316.0,pos_2026-12-05.pdf
+2026-11-15,2026-11-21,city,,Afeef,508.0,21953.0,pos_2026-12-05.pdf
+2026-11-15,2026-11-21,city,,Ahad-Almasarha,339.0,10127.0,pos_2026-12-05.pdf
+2026-11-15,2026-11-21,city,,Ahad-Rufaidah,437.0,19636.0,pos_2026-12-05.pdf
+2026-11-15,2026-11-21,city,,Al-Badaea,363.0,13786.0,pos_2026-12-05.pdf
+2026-11-15,2026-11-21,city,,Al-Baha,934.0,44427.0,pos_2026-12-05.pdf
+2026-11-15,2026-11-21,city,,Al-Bekairiyah,485.0,24186.0,pos_2026-12-05.pdf
+2026-11-15,2026-11-21,city,,Al-Dahran,739.0,47511.0,pos_2026-12-05.pdf
+2026-11-15,2026-11-21,city,,Al-Darb,294.0,12367.0,pos_2026-12-05.pdf
+2026-11-15,2026-11-21,city,,Al-Dawadmi,948.0,47152.0,pos_2026-12-05.pdf
+2026-11-15,2026-11-21,city,,Al-Gunfudah,1033.0,38604.0,pos_2026-12-05.pdf
+2026-11-15,2026-11-21,city,,Al-Hofuf,2308.0,132106.0,pos_2026-12-05.pdf
+2026-11-15,2026-11-21,city,,Al-Jubail,2684.0,139405.0,pos_2026-12-05.pdf
+2026-11-15,2026-11-21,city,,Al-Khafji,694.0,36204.0,pos_2026-12-05.pdf
+2026-11-15,2026-11-21,city,,Al-Kharj,2462.0,117388.0,pos_2026-12-05.pdf
+2026-11-15,2026-11-21,city,,Al-Khubar,5091.0,388346.0,pos_2026-12-05.pdf
+2026-11-15,2026-11-21,city,,Al-Madinah,9354.0,566305.0,pos_2026-12-05.pdf
+2026-11-15,2026-11-21,city,,Al-Majma'a,745.0,36188.0,pos_2026-12-05.pdf
+2026-11-15,2026-11-21,city,,Al-Mubarraz,812.0,46417.0,pos_2026-12-05.pdf
+2026-11-15,2026-11-21,city,,Al-Muzahmiya,538.0,25671.0,pos_2026-12-05.pdf
+2026-11-15,2026-11-21,city,,Al-Neairiyah,407.0,20134.0,pos_2026-12-05.pdf
+2026-11-15,2026-11-21,city,,Al-Ola,394.0,18057.0,pos_2026-12-05.pdf
+2026-11-15,2026-11-21,city,,Al-Qateef,1578.0,90205.0,pos_2026-12-05.pdf
+2026-11-15,2026-11-21,city,,Al-Queyah,431.0,17671.0,pos_2026-12-05.pdf
+2026-11-15,2026-11-21,city,,Al-Qurayyat,861.0,35745.0,pos_2026-12-05.pdf
+2026-11-15,2026-11-21,city,,Al-Rass,1108.0,57029.0,pos_2026-12-05.pdf
+2026-11-15,2026-11-21,city,,Al-Tayef,5923.0,284459.0,pos_2026-12-05.pdf
+2026-11-15,2026-11-21,city,,Al-Zulfi,509.0,25335.0,pos_2026-12-05.pdf
+2026-11-15,2026-11-21,city,,Al-laith,371.0,11277.0,pos_2026-12-05.pdf
+2026-11-15,2026-11-21,city,,Amluj,366.0,15319.0,pos_2026-12-05.pdf
+2026-11-15,2026-11-21,city,,Ar'ar,1182.0,54888.0,pos_2026-12-05.pdf
+2026-11-15,2026-11-21,city,,Baish,417.0,15346.0,pos_2026-12-05.pdf
+2026-11-15,2026-11-21,city,,Besha,1024.0,45010.0,pos_2026-12-05.pdf
+2026-11-15,2026-11-21,city,,Buraidah,5618.0,371061.0,pos_2026-12-05.pdf
+2026-11-15,2026-11-21,city,,Dammam,9775.0,672842.0,pos_2026-12-05.pdf
+2026-11-15,2026-11-21,city,,Hafrel-Batin,2760.0,136983.0,pos_2026-12-05.pdf
+2026-11-15,2026-11-21,city,,Hayel,4102.0,215080.0,pos_2026-12-05.pdf
+2026-11-15,2026-11-21,city,,Jazan,2758.0,137390.0,pos_2026-12-05.pdf
+2026-11-15,2026-11-21,city,,Jeddah,27374.0,1835915.0,pos_2026-12-05.pdf
+2026-11-15,2026-11-21,city,,Khamis-Mushait,3739.0,244921.0,pos_2026-12-05.pdf
+2026-11-15,2026-11-21,city,,Mahayel,1390.0,59168.0,pos_2026-12-05.pdf
+2026-11-15,2026-11-21,city,,Makkah,9373.0,535162.0,pos_2026-12-05.pdf
+2026-11-15,2026-11-21,city,,Najran,2577.0,128670.0,pos_2026-12-05.pdf
+2026-11-15,2026-11-21,city,,Onaizah,1600.0,84456.0,pos_2026-12-05.pdf
+2026-11-15,2026-11-21,city,,Others,25222.0,935804.0,pos_2026-12-05.pdf
+2026-11-15,2026-11-21,city,,Rabehg,616.0,19917.0,pos_2026-12-05.pdf
+2026-11-15,2026-11-21,city,,Rafha,554.0,21930.0,pos_2026-12-05.pdf
+2026-11-15,2026-11-21,city,,Riyadh,82337.0,4881063.0,pos_2026-12-05.pdf
+2026-11-15,2026-11-21,city,,Sabya,899.0,39914.0,pos_2026-12-05.pdf
+2026-11-15,2026-11-21,city,,Safwa,275.0,10817.0,pos_2026-12-05.pdf
+2026-11-15,2026-11-21,city,,Saihat,407.0,20983.0,pos_2026-12-05.pdf
+2026-11-15,2026-11-21,city,,Sakaka,1462.0,75878.0,pos_2026-12-05.pdf
+2026-11-15,2026-11-21,city,,Samta,691.0,28526.0,pos_2026-12-05.pdf
+2026-11-15,2026-11-21,city,,Shagraa,357.0,17518.0,pos_2026-12-05.pdf
+2026-11-15,2026-11-21,city,,Sharora,578.0,20636.0,pos_2026-12-05.pdf
+2026-11-15,2026-11-21,city,,Tabarjal,459.0,18593.0,pos_2026-12-05.pdf
+2026-11-15,2026-11-21,city,,Tabouk,4211.0,216596.0,pos_2026-12-05.pdf
+2026-11-15,2026-11-21,city,,Tareef,341.0,12271.0,pos_2026-12-05.pdf
+2026-11-15,2026-11-21,city,,Wadil-Dawaser,553.0,25537.0,pos_2026-12-05.pdf
+2026-11-15,2026-11-21,city,,Yanbu,2114.0,95528.0,pos_2026-12-05.pdf
+2026-11-22,2026-11-28,activity,,"Apparel, Clothing & Accessories",12394.0,1519219.0,pos_2026-12-05.pdf
+2026-11-22,2026-11-28,activity,,Bakeries & Pastries,6932.0,294024.0,pos_2026-12-05.pdf
+2026-11-22,2026-11-28,activity,,Construction & Building Materials,3604.0,467066.0,pos_2026-12-05.pdf
+2026-11-22,2026-11-28,activity,,Education,112.0,61962.0,pos_2026-12-05.pdf
+2026-11-22,2026-11-28,activity,,Electronic & Electric Devices,2064.0,198133.0,pos_2026-12-05.pdf
+2026-11-22,2026-11-28,activity,,Food & Beverages,59484.0,2536281.0,pos_2026-12-05.pdf
+2026-11-22,2026-11-28,activity,,Furniture & Home Supplies,3287.0,505908.0,pos_2026-12-05.pdf
+2026-11-22,2026-11-28,activity,,Gas Stations,18165.0,1060646.0,pos_2026-12-05.pdf
+2026-11-22,2026-11-28,activity,,Health,10507.0,887937.0,pos_2026-12-05.pdf
+2026-11-22,2026-11-28,activity,,Hotels,1090.0,380058.0,pos_2026-12-05.pdf
+2026-11-22,2026-11-28,activity,,Jewelry,540.0,950490.0,pos_2026-12-05.pdf
+2026-11-22,2026-11-28,activity,,Laundry Services,3216.0,67753.0,pos_2026-12-05.pdf
+2026-11-22,2026-11-28,activity,,Others,40606.0,2208995.0,pos_2026-12-05.pdf
+2026-11-22,2026-11-28,activity,,Professional & Business Services,13494.0,637868.0,pos_2026-12-05.pdf
+2026-11-22,2026-11-28,activity,,Public Utilities & Services,1286.0,81522.0,pos_2026-12-05.pdf
+2026-11-22,2026-11-28,activity,,Recreation & Culture,4198.0,418277.0,pos_2026-12-05.pdf
+2026-11-22,2026-11-28,activity,,Restaurants & Cafés,62670.0,2047359.0,pos_2026-12-05.pdf
+2026-11-22,2026-11-28,activity,,Telecommunication,6274.0,261710.0,pos_2026-12-05.pdf
+2026-11-22,2026-11-28,activity,,Total,257645.0,15653673.0,pos_2026-12-05.pdf
+2026-11-22,2026-11-28,activity,,Transportation,7722.0,1068464.0,pos_2026-12-05.pdf
+2026-11-22,2026-11-28,activity,Health,Medical Services,3480.0,483035.0,pos_2026-12-05.pdf
+2026-11-22,2026-11-28,activity,Health,Personal Care,3201.0,164049.0,pos_2026-12-05.pdf
+2026-11-22,2026-11-28,activity,Health,Pharmacies & Medical Supplies,3826.0,240854.0,pos_2026-12-05.pdf
+2026-11-22,2026-11-28,activity,Recreation & Culture,Books & Stationery,1029.0,142718.0,pos_2026-12-05.pdf
+2026-11-22,2026-11-28,activity,Recreation & Culture,Recreation,3169.0,275559.0,pos_2026-12-05.pdf
+2026-11-22,2026-11-28,activity,Transportation,Airlines,214.0,35432.0,pos_2026-12-05.pdf
+2026-11-22,2026-11-28,activity,Transportation,Auto & Equipment Rentals,280.0,67208.0,pos_2026-12-05.pdf
+2026-11-22,2026-11-28,activity,Transportation,Freight Transport & Postal & Courier Services,345.0,44521.0,pos_2026-12-05.pdf
+2026-11-22,2026-11-28,activity,Transportation,Maintenance & Repair of Vehicles,3150.0,272121.0,pos_2026-12-05.pdf
+2026-11-22,2026-11-28,activity,Transportation,Others,1043.0,85722.0,pos_2026-12-05.pdf
+2026-11-22,2026-11-28,activity,Transportation,Trade of Vehicles & Spare Parts,2689.0,563460.0,pos_2026-12-05.pdf
+2026-11-22,2026-11-28,city,,Abha,2740.0,158284.0,pos_2026-12-05.pdf
+2026-11-22,2026-11-28,city,,Abu-Areesh,994.0,48129.0,pos_2026-12-05.pdf
+2026-11-22,2026-11-28,city,,Afeef,570.0,28037.0,pos_2026-12-05.pdf
+2026-11-22,2026-11-28,city,,Ahad-Almasarha,385.0,14151.0,pos_2026-12-05.pdf
+2026-11-22,2026-11-28,city,,Ahad-Rufaidah,418.0,21271.0,pos_2026-12-05.pdf
+2026-11-22,2026-11-28,city,,Al-Badaea,393.0,16434.0,pos_2026-12-05.pdf
+2026-11-22,2026-11-28,city,,Al-Baha,914.0,49986.0,pos_2026-12-05.pdf
+2026-11-22,2026-11-28,city,,Al-Bekairiyah,541.0,27851.0,pos_2026-12-05.pdf
+2026-11-22,2026-11-28,city,,Al-Dahran,732.0,53080.0,pos_2026-12-05.pdf
+2026-11-22,2026-11-28,city,,Al-Darb,390.0,18627.0,pos_2026-12-05.pdf
+2026-11-22,2026-11-28,city,,Al-Dawadmi,1012.0,57512.0,pos_2026-12-05.pdf
+2026-11-22,2026-11-28,city,,Al-Gunfudah,1234.0,52906.0,pos_2026-12-05.pdf
+2026-11-22,2026-11-28,city,,Al-Hofuf,2389.0,147427.0,pos_2026-12-05.pdf
+2026-11-22,2026-11-28,city,,Al-Jubail,2634.0,145842.0,pos_2026-12-05.pdf
+2026-11-22,2026-11-28,city,,Al-Khafji,742.0,42365.0,pos_2026-12-05.pdf
+2026-11-22,2026-11-28,city,,Al-Kharj,2513.0,134288.0,pos_2026-12-05.pdf
+2026-11-22,2026-11-28,city,,Al-Khubar,5389.0,435908.0,pos_2026-12-05.pdf
+2026-11-22,2026-11-28,city,,Al-Madinah,10571.0,708876.0,pos_2026-12-05.pdf
+2026-11-22,2026-11-28,city,,Al-Majma'a,761.0,42638.0,pos_2026-12-05.pdf
+2026-11-22,2026-11-28,city,,Al-Mubarraz,841.0,52876.0,pos_2026-12-05.pdf
+2026-11-22,2026-11-28,city,,Al-Muzahmiya,585.0,31118.0,pos_2026-12-05.pdf
+2026-11-22,2026-11-28,city,,Al-Neairiyah,436.0,23496.0,pos_2026-12-05.pdf
+2026-11-22,2026-11-28,city,,Al-Ola,489.0,26765.0,pos_2026-12-05.pdf
+2026-11-22,2026-11-28,city,,Al-Qateef,1575.0,94937.0,pos_2026-12-05.pdf
+2026-11-22,2026-11-28,city,,Al-Queyah,474.0,22277.0,pos_2026-12-05.pdf
+2026-11-22,2026-11-28,city,,Al-Qurayyat,944.0,46066.0,pos_2026-12-05.pdf
+2026-11-22,2026-11-28,city,,Al-Rass,1209.0,70574.0,pos_2026-12-05.pdf
+2026-11-22,2026-11-28,city,,Al-Tayef,6422.0,357312.0,pos_2026-12-05.pdf
+2026-11-22,2026-11-28,city,,Al-Zulfi,573.0,31689.0,pos_2026-12-05.pdf
+2026-11-22,2026-11-28,city,,Al-laith,427.0,15290.0,pos_2026-12-05.pdf
+2026-11-22,2026-11-28,city,,Amluj,413.0,20112.0,pos_2026-12-05.pdf
+2026-11-22,2026-11-28,city,,Ar'ar,1320.0,73686.0,pos_2026-12-05.pdf
+2026-11-22,2026-11-28,city,,Baish,468.0,19123.0,pos_2026-12-05.pdf
+2026-11-22,2026-11-28,city,,Besha,1103.0,56357.0,pos_2026-12-05.pdf
+2026-11-22,2026-11-28,city,,Buraidah,6045.0,434252.0,pos_2026-12-05.pdf
+2026-11-22,2026-11-28,city,,Dammam,9992.0,719260.0,pos_2026-12-05.pdf
+2026-11-22,2026-11-28,city,,Hafrel-Batin,3002.0,173672.0,pos_2026-12-05.pdf
+2026-11-22,2026-11-28,city,,Hayel,4669.0,278102.0,pos_2026-12-05.pdf
+2026-11-22,2026-11-28,city,,Jazan,3179.0,175915.0,pos_2026-12-05.pdf
+2026-11-22,2026-11-28,city,,Jeddah,29207.0,2119948.0,pos_2026-12-05.pdf
+2026-11-22,2026-11-28,city,,Khamis-Mushait,3811.0,270331.0,pos_2026-12-05.pdf
+2026-11-22,2026-11-28,city,,Mahayel,1604.0,78513.0,pos_2026-12-05.pdf
+2026-11-22,2026-11-28,city,,Makkah,10183.0,633575.0,pos_2026-12-05.pdf
+2026-11-22,2026-11-28,city,,Najran,2732.0,154329.0,pos_2026-12-05.pdf
+2026-11-22,2026-11-28,city,,Onaizah,1794.0,103895.0,pos_2026-12-05.pdf
+2026-11-22,2026-11-28,city,,Others,27618.0,1202544.0,pos_2026-12-05.pdf
+2026-11-22,2026-11-28,city,,Rabehg,647.0,24198.0,pos_2026-12-05.pdf
+2026-11-22,2026-11-28,city,,Rafha,625.0,28943.0,pos_2026-12-05.pdf
+2026-11-22,2026-11-28,city,,Riyadh,86806.0,5402889.0,pos_2026-12-05.pdf
+2026-11-22,2026-11-28,city,,Sabya,1013.0,52235.0,pos_2026-12-05.pdf
+2026-11-22,2026-11-28,city,,Safwa,271.0,11404.0,pos_2026-12-05.pdf
+2026-11-22,2026-11-28,city,,Saihat,406.0,22095.0,pos_2026-12-05.pdf
+2026-11-22,2026-11-28,city,,Sakaka,1592.0,96884.0,pos_2026-12-05.pdf
+2026-11-22,2026-11-28,city,,Samta,805.0,38031.0,pos_2026-12-05.pdf
+2026-11-22,2026-11-28,city,,Shagraa,392.0,20860.0,pos_2026-12-05.pdf
+2026-11-22,2026-11-28,city,,Sharora,623.0,25538.0,pos_2026-12-05.pdf
+2026-11-22,2026-11-28,city,,Tabarjal,484.0,22702.0,pos_2026-12-05.pdf
+2026-11-22,2026-11-28,city,,Tabouk,4444.0,259928.0,pos_2026-12-05.pdf
+2026-11-22,2026-11-28,city,,Tareef,382.0,15600.0,pos_2026-12-05.pdf
+2026-11-22,2026-11-28,city,,Wadil-Dawaser,578.0,30001.0,pos_2026-12-05.pdf
+2026-11-22,2026-11-28,city,,Yanbu,2141.0,112738.0,pos_2026-12-05.pdf
+2026-11-29,2026-12-05,activity,,"Apparel, Clothing & Accessories",12673.0,1482111.0,pos_2026-12-05.pdf
+2026-11-29,2026-12-05,activity,,Bakeries & Pastries,7141.0,296464.0,pos_2026-12-05.pdf
+2026-11-29,2026-12-05,activity,,Construction & Building Materials,3824.0,482073.0,pos_2026-12-05.pdf
+2026-11-29,2026-12-05,activity,,Education,194.0,166506.0,pos_2026-12-05.pdf
+2026-11-29,2026-12-05,activity,,Electronic & Electric Devices,2233.0,211274.0,pos_2026-12-05.pdf
+2026-11-29,2026-12-05,activity,,Food & Beverages,62828.0,2813327.0,pos_2026-12-05.pdf
+2026-11-29,2026-12-05,activity,,Furniture & Home Supplies,3508.0,543216.0,pos_2026-12-05.pdf
+2026-11-29,2026-12-05,activity,,Gas Stations,18315.0,1063586.0,pos_2026-12-05.pdf
+2026-11-29,2026-12-05,activity,,Health,11210.0,965852.0,pos_2026-12-05.pdf
+2026-11-29,2026-12-05,activity,,Hotels,864.0,291721.0,pos_2026-12-05.pdf
+2026-11-29,2026-12-05,activity,,Jewelry,487.0,633687.0,pos_2026-12-05.pdf
+2026-11-29,2026-12-05,activity,,Laundry Services,3284.0,69803.0,pos_2026-12-05.pdf
+2026-11-29,2026-12-05,activity,,Others,42446.0,2341902.0,pos_2026-12-05.pdf
+2026-11-29,2026-12-05,activity,,Professional & Business Services,13918.0,666186.0,pos_2026-12-05.pdf
+2026-11-29,2026-12-05,activity,,Public Utilities & Services,1407.0,89844.0,pos_2026-12-05.pdf
+2026-11-29,2026-12-05,activity,,Recreation & Culture,4590.0,420426.0,pos_2026-12-05.pdf
+2026-11-29,2026-12-05,activity,,Restaurants & Cafés,64943.0,1967617.0,pos_2026-12-05.pdf
+2026-11-29,2026-12-05,activity,,Telecommunication,6773.0,294225.0,pos_2026-12-05.pdf
+2026-11-29,2026-12-05,activity,,Total,268886.0,15924134.0,pos_2026-12-05.pdf
+2026-11-29,2026-12-05,activity,,Transportation,8247.0,1124314.0,pos_2026-12-05.pdf
+2026-11-29,2026-12-05,activity,Health,Medical Services,3896.0,550738.0,pos_2026-12-05.pdf
+2026-11-29,2026-12-05,activity,Health,Personal Care,3230.0,155430.0,pos_2026-12-05.pdf
+2026-11-29,2026-12-05,activity,Health,Pharmacies & Medical Supplies,4085.0,259684.0,pos_2026-12-05.pdf
+2026-11-29,2026-12-05,activity,Recreation & Culture,Books & Stationery,1628.0,155379.0,pos_2026-12-05.pdf
+2026-11-29,2026-12-05,activity,Recreation & Culture,Recreation,2963.0,265047.0,pos_2026-12-05.pdf
+2026-11-29,2026-12-05,activity,Transportation,Airlines,207.0,42307.0,pos_2026-12-05.pdf
+2026-11-29,2026-12-05,activity,Transportation,Auto & Equipment Rentals,272.0,68651.0,pos_2026-12-05.pdf
+2026-11-29,2026-12-05,activity,Transportation,Freight Transport & Postal & Courier Services,412.0,54322.0,pos_2026-12-05.pdf
+2026-11-29,2026-12-05,activity,Transportation,Maintenance & Repair of Vehicles,3266.0,283464.0,pos_2026-12-05.pdf
+2026-11-29,2026-12-05,activity,Transportation,Others,1171.0,105277.0,pos_2026-12-05.pdf
+2026-11-29,2026-12-05,activity,Transportation,Trade of Vehicles & Spare Parts,2920.0,570292.0,pos_2026-12-05.pdf
+2026-11-29,2026-12-05,city,,Abha,2975.0,170838.0,pos_2026-12-05.pdf
+2026-11-29,2026-12-05,city,,Abu-Areesh,1069.0,52042.0,pos_2026-12-05.pdf
+2026-11-29,2026-12-05,city,,Afeef,569.0,28118.0,pos_2026-12-05.pdf
+2026-11-29,2026-12-05,city,,Ahad-Almasarha,414.0,15777.0,pos_2026-12-05.pdf
+2026-11-29,2026-12-05,city,,Ahad-Rufaidah,488.0,24432.0,pos_2026-12-05.pdf
+2026-11-29,2026-12-05,city,,Al-Badaea,401.0,16957.0,pos_2026-12-05.pdf
+2026-11-29,2026-12-05,city,,Al-Baha,1050.0,56975.0,pos_2026-12-05.pdf
+2026-11-29,2026-12-05,city,,Al-Bekairiyah,535.0,26449.0,pos_2026-12-05.pdf
+2026-11-29,2026-12-05,city,,Al-Dahran,772.0,54904.0,pos_2026-12-05.pdf
+2026-11-29,2026-12-05,city,,Al-Darb,357.0,16741.0,pos_2026-12-05.pdf
+2026-11-29,2026-12-05,city,,Al-Dawadmi,1067.0,58905.0,pos_2026-12-05.pdf
+2026-11-29,2026-12-05,city,,Al-Gunfudah,1198.0,51519.0,pos_2026-12-05.pdf
+2026-11-29,2026-12-05,city,,Al-Hofuf,2586.0,162230.0,pos_2026-12-05.pdf
+2026-11-29,2026-12-05,city,,Al-Jubail,2918.0,169966.0,pos_2026-12-05.pdf
+2026-11-29,2026-12-05,city,,Al-Khafji,779.0,44199.0,pos_2026-12-05.pdf
+2026-11-29,2026-12-05,city,,Al-Kharj,2783.0,145807.0,pos_2026-12-05.pdf
+2026-11-29,2026-12-05,city,,Al-Khubar,5536.0,436283.0,pos_2026-12-05.pdf
+2026-11-29,2026-12-05,city,,Al-Madinah,10275.0,638708.0,pos_2026-12-05.pdf
+2026-11-29,2026-12-05,city,,Al-Majma'a,847.0,44152.0,pos_2026-12-05.pdf
+2026-11-29,2026-12-05,city,,Al-Mubarraz,924.0,61924.0,pos_2026-12-05.pdf
+2026-11-29,2026-12-05,city,,Al-Muzahmiya,587.0,30793.0,pos_2026-12-05.pdf
+2026-11-29,2026-12-05,city,,Al-Neairiyah,464.0,25059.0,pos_2026-12-05.pdf
+2026-11-29,2026-12-05,city,,Al-Ola,460.0,23621.0,pos_2026-12-05.pdf
+2026-11-29,2026-12-05,city,,Al-Qateef,1728.0,108480.0,pos_2026-12-05.pdf
+2026-11-29,2026-12-05,city,,Al-Queyah,468.0,21573.0,pos_2026-12-05.pdf
+2026-11-29,2026-12-05,city,,Al-Qurayyat,1066.0,53082.0,pos_2026-12-05.pdf
+2026-11-29,2026-12-05,city,,Al-Rass,1229.0,70217.0,pos_2026-12-05.pdf
+2026-11-29,2026-12-05,city,,Al-Tayef,6565.0,346725.0,pos_2026-12-05.pdf
+2026-11-29,2026-12-05,city,,Al-Zulfi,547.0,29346.0,pos_2026-12-05.pdf
+2026-11-29,2026-12-05,city,,Al-laith,425.0,15303.0,pos_2026-12-05.pdf
+2026-11-29,2026-12-05,city,,Amluj,415.0,18213.0,pos_2026-12-05.pdf
+2026-11-29,2026-12-05,city,,Ar'ar,1428.0,79189.0,pos_2026-12-05.pdf
+2026-11-29,2026-12-05,city,,Baish,493.0,21756.0,pos_2026-12-05.pdf
+2026-11-29,2026-12-05,city,,Besha,1174.0,59380.0,pos_2026-12-05.pdf
+2026-11-29,2026-12-05,city,,Buraidah,6097.0,420376.0,pos_2026-12-05.pdf
+2026-11-29,2026-12-05,city,,Dammam,10704.0,767372.0,pos_2026-12-05.pdf
+2026-11-29,2026-12-05,city,,Hafrel-Batin,3220.0,177732.0,pos_2026-12-05.pdf
+2026-11-29,2026-12-05,city,,Hayel,4664.0,277146.0,pos_2026-12-05.pdf
+2026-11-29,2026-12-05,city,,Jazan,3274.0,181723.0,pos_2026-12-05.pdf
+2026-11-29,2026-12-05,city,,Jeddah,30088.0,2040588.0,pos_2026-12-05.pdf
+2026-11-29,2026-12-05,city,,Khamis-Mushait,4281.0,303207.0,pos_2026-12-05.pdf
+2026-11-29,2026-12-05,city,,Mahayel,1642.0,81651.0,pos_2026-12-05.pdf
+2026-11-29,2026-12-05,city,,Makkah,10402.0,621253.0,pos_2026-12-05.pdf
+2026-11-29,2026-12-05,city,,Najran,2977.0,164221.0,pos_2026-12-05.pdf
+2026-11-29,2026-12-05,city,,Onaizah,1737.0,100609.0,pos_2026-12-05.pdf
+2026-11-29,2026-12-05,city,,Others,27796.0,1181793.0,pos_2026-12-05.pdf
+2026-11-29,2026-12-05,city,,Rabehg,703.0,26605.0,pos_2026-12-05.pdf
+2026-11-29,2026-12-05,city,,Rafha,642.0,29788.0,pos_2026-12-05.pdf
+2026-11-29,2026-12-05,city,,Riyadh,91672.0,5607768.0,pos_2026-12-05.pdf
+2026-11-29,2026-12-05,city,,Sabya,1084.0,57048.0,pos_2026-12-05.pdf
+2026-11-29,2026-12-05,city,,Safwa,297.0,13115.0,pos_2026-12-05.pdf
+2026-11-29,2026-12-05,city,,Saihat,447.0,25285.0,pos_2026-12-05.pdf
+2026-11-29,2026-12-05,city,,Sakaka,1694.0,99334.0,pos_2026-12-05.pdf
+2026-11-29,2026-12-05,city,,Samta,837.0,38185.0,pos_2026-12-05.pdf
+2026-11-29,2026-12-05,city,,Shagraa,384.0,20364.0,pos_2026-12-05.pdf
+2026-11-29,2026-12-05,city,,Sharora,703.0,27211.0,pos_2026-12-05.pdf
+2026-11-29,2026-12-05,city,,Tabarjal,570.0,27959.0,pos_2026-12-05.pdf
+2026-11-29,2026-12-05,city,,Tabouk,4929.0,283093.0,pos_2026-12-05.pdf
+2026-11-29,2026-12-05,city,,Tareef,400.0,16958.0,pos_2026-12-05.pdf
+2026-11-29,2026-12-05,city,,Wadil-Dawaser,644.0,33277.0,pos_2026-12-05.pdf
+2026-11-29,2026-12-05,city,,Yanbu,2404.0,120811.0,pos_2026-12-05.pdf
