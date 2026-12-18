@@ -65,15 +65,39 @@ def candidate_names(d):
             yield name
 
 
+class Unreachable(Exception):
+    pass
+
+
+FAILS = {"n": 0}
+
+
 def fetch_pdf(session, url):
     """Return the PDF bytes if url serves a real PDF, else None."""
     try:
-        r = session.get(url, timeout=30, allow_redirects=True)
-    except requests.RequestException:
+        r = session.get(url, timeout=20, allow_redirects=True)
+    except requests.RequestException as e:
+        FAILS["n"] += 1
+        print(f"  network error: {type(e).__name__} for {url}", flush=True)
+        if FAILS["n"] >= 5:
+            raise Unreachable("SAMA's site did not respond to 5 requests; stopping.")
         return None
+    FAILS["n"] = 0
     if r.status_code == 200 and r.content[:4] == b"%PDF":
         return r.content
     return None
+
+
+def probe(session):
+    """Check that SAMA's site answers at all, using a report we know exists."""
+    url = BASES[0] + "Weekly_Points_of_Sale_Transactions_Report_5th-Dec-2026.pdf"
+    t = time.time()
+    try:
+        r = session.get(url, timeout=20)
+        print(f"probe: HTTP {r.status_code}, {len(r.content):,} bytes, "
+              f"PDF={r.content[:4] == b'%PDF'}, {time.time() - t:.1f}s", flush=True)
+    except requests.RequestException as e:
+        raise Unreachable(f"SAMA's site is not reachable from here ({type(e).__name__}).")
 
 
 def load_manifest():
@@ -108,6 +132,7 @@ def main():
     session = requests.Session()
     session.headers.update(HEADERS)
     new = 0
+    probe(session)
 
     # 1. URLs added by hand.
     if EXTRA_URLS.exists():
@@ -140,7 +165,8 @@ def main():
                 found = url
                 new += 1
                 break
-        print(f"{d}: {'downloaded ' + found if found else 'not found'}")
+        print(f"{d}: {'downloaded ' + found if found else 'not found'}", flush=True)
+        save_manifest(manifest)
 
     save_manifest(manifest)
     print(f"{new} new report(s)")
