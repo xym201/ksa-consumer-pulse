@@ -9,6 +9,9 @@ on:
       weeks:
         description: "How many recent Saturdays to look for (use ~56 to backfill a year)"
         default: "6"
+      step:
+        description: "Check every Nth Saturday (4 is enough for backfills; each report covers 4 weeks)"
+        default: "1"
 
 permissions:
   contents: write
@@ -28,7 +31,7 @@ jobs:
         run: pip install -r requirements.txt
 
       - name: Download new reports
-        run: python scripts/download_sama_pos.py --weeks "${{ github.event.inputs.weeks || '6' }}"
+        run: python scripts/download_sama_pos.py --weeks "${{ github.event.inputs.weeks || '6' }}" --step "${{ github.event.inputs.step || '1' }}"
 
       - name: Parse all reports (fails if any table does not add up)
         run: python scripts/parse_sama_pos.py data/raw/sama_pos/*.pdf -o data/pos_weekly.csv

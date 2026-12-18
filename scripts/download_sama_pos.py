@@ -15,7 +15,7 @@ data/raw/sama_pos/extra_urls.txt (one per line) and it will be downloaded.
 
 Usage:
   python scripts/download_sama_pos.py --weeks 6     # last 6 Saturdays
-  python scripts/download_sama_pos.py --weeks 56    # about a year of history
+  python scripts/download_sama_pos.py --weeks 56 --step 4   # a year of history, one report per 4 weeks
 """
 
 import argparse
@@ -124,6 +124,8 @@ def last_saturdays(n, today=None):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--weeks", type=int, default=6, help="how many recent Saturdays to check")
+    ap.add_argument("--step", type=int, default=1,
+                    help="check every Nth Saturday; each report covers 4 weeks, so --step 4 is enough for backfills")
     ap.add_argument("--delay", type=float, default=0.2, help="seconds between requests")
     args = ap.parse_args()
 
@@ -150,7 +152,7 @@ def main():
                 print(f"could not download manual URL {url}")
 
     # 2. Guess URLs for each recent Saturday.
-    for d in last_saturdays(args.weeks):
+    for d in last_saturdays(args.weeks)[::args.step]:
         out = RAW_DIR / f"pos_{d.isoformat()}.pdf"
         if out.exists():
             continue
