@@ -7,7 +7,7 @@ Each report holds 4 weeks of data:
 
 Output columns (one row per week x activity/city):
   week_start, week_end, week_start_id, week_end_id, dimension, parent, name,
-  transactions_k, value_sar_k, source_file
+  transactions_k, value_sar_k, source_file, weeks_ago
 
 Units: SAMA reports both measures in thousands
 (transactions in thousand operations, value in thousand SAR).
@@ -178,6 +178,10 @@ def main():
             all_rows[(r["week_end"], r["dimension"], r["parent"], r["name"])] = r
 
     rows = sorted(all_rows.values(), key=lambda r: (r["week_end"], r["dimension"], r["parent"], r["name"]))
+    # weeks_ago: 0 = latest week in the data, 1 = the week before, 52 = same week last year.
+    latest = max(datetime.fromisoformat(r["week_end"]) for r in rows)
+    for r in rows:
+        r["weeks_ago"] = (latest - datetime.fromisoformat(r["week_end"])).days // 7
     with open(args.out, "w", newline="", encoding="utf-8") as f:
         w = csv.DictWriter(f, fieldnames=list(rows[0].keys()))
         w.writeheader()

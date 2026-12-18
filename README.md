@@ -55,6 +55,7 @@ The 61 cities also add up to the national total, to within SAMA's own rounding o
 | `transactions_k` | Number of POS transactions, in thousands |
 | `value_sar_k` | Value of POS transactions, in thousand SAR |
 | `source_file` | The PDF the row came from |
+| `weeks_ago` | 0 = latest week in the data, 1 = the week before, 52 = the same week last year. Recalculated every update |
 
 When reports overlap (each covers 4 weeks), the most recent report wins.
 
