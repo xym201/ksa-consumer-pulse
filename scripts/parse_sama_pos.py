@@ -6,7 +6,7 @@ Each report holds 4 weeks of data:
   Table 2.x - by city
 
 Output columns (one row per week x activity/city):
-  week_start, week_end, dimension, parent, name,
+  week_start, week_end, week_start_id, week_end_id, dimension, parent, name,
   transactions_k, value_sar_k, source_file
 
 Units: SAMA reports both measures in thousands
@@ -117,6 +117,16 @@ def check_activity_totals(acts, weeks, src):
     return problems
 
 
+def week_cols(week):
+    """ISO dates for people, plus YYYYMMDD numbers that BI tools (Looker Studio,
+    Google Sheets) read as dates without converting them to serial numbers."""
+    start, end = week
+    return {
+        "week_start": start.isoformat(), "week_end": end.isoformat(),
+        "week_start_id": int(start.strftime("%Y%m%d")), "week_end_id": int(end.strftime("%Y%m%d")),
+    }
+
+
 def parse_report(path):
     path = Path(path)
     with pdfplumber.open(path) as pdf:
@@ -136,14 +146,14 @@ def parse_report(path):
     for parent, name, vals in acts:
         for w, (n, v) in enumerate(vals):
             rows.append({
-                "week_start": weeks[w][0].isoformat(), "week_end": weeks[w][1].isoformat(),
+                **week_cols(weeks[w]),
                 "dimension": "activity", "parent": parent or "", "name": name,
                 "transactions_k": n, "value_sar_k": v, "source_file": path.name,
             })
     for name, vals in cities:
         for w, (n, v) in enumerate(vals):
             rows.append({
-                "week_start": weeks[w][0].isoformat(), "week_end": weeks[w][1].isoformat(),
+                **week_cols(weeks[w]),
                 "dimension": "city", "parent": "", "name": name,
                 "transactions_k": n, "value_sar_k": v, "source_file": path.name,
             })

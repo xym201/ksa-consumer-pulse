@@ -48,6 +48,7 @@ The 61 cities also add up to the national total, to within SAMA's own rounding o
 | Column | Description |
 |---|---|
 | `week_start`, `week_end` | The week covered (Sunday to Saturday) |
+| `week_start_id`, `week_end_id` | The same dates as YYYYMMDD numbers, which Looker Studio reads as dates |
 | `dimension` | `activity` (sector) or `city` |
 | `parent` | For sub-sectors, the sector they belong to (e.g. `Health`) |
 | `name` | Sector or city name, plus a `Total` row for the whole Kingdom |
