@@ -28,7 +28,8 @@ SAMA website (weekly PDF)
 data/raw/sama_pos/*.pdf
         │  scripts/parse_sama_pos.py      – extracts tables, validates totals
         ▼
-data/pos_weekly.csv  ──►  Google Sheets (IMPORTDATA)  ──►  Looker Studio dashboard
+data/pos_weekly.csv  ──►  scripts/build_summary.py  ──►  data/summary_latest.csv
+        │  ──►  Google Sheets (IMPORTDATA)  ──►  Looker Studio dashboard
 ```
 
 A GitHub Actions workflow (`.github/workflows/update-sama-pos.yml`) runs this every Sunday to Tuesday and commits any new data. No server and no manual steps.
@@ -58,6 +59,10 @@ The 61 cities also add up to the national total, to within SAMA's own rounding o
 | `weeks_ago` | 0 = latest week in the data, 1 = the week before, 52 = the same week last year. Recalculated every update |
 
 When reports overlap (each covers 4 weeks), the most recent report wins.
+
+### `data/summary_latest.csv`
+
+One row per sector, sub-sector and city for the **latest week**: spending (SAR m), change vs the previous week and vs the same week last year, each with a ▲ / ▼ / ■ arrow (■ = within ±0.5%), share of national spending, and average spend per transaction. It's rebuilt on every update and drives the dashboard's movers tables.
 
 **Use it in Google Sheets:**
 

@@ -36,6 +36,9 @@ jobs:
       - name: Parse all reports (fails if any table does not add up)
         run: python scripts/parse_sama_pos.py data/raw/sama_pos/*.pdf -o data/pos_weekly.csv
 
+      - name: Build latest-week summary
+        run: python scripts/build_summary.py data/pos_weekly.csv -o data/summary_latest.csv
+
       - name: Commit updated data
         run: |
           git config user.name "github-actions[bot]"
